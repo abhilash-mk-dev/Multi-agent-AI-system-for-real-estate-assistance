@@ -1,0 +1,246 @@
+(housepriceproject) user@Ablue:~/manipal/bengaluru_house_agent$ python app.py
+🏠 Bengaluru House Price Assistant
+Type 'exit' to quit.
+
+You: Estimate price for a 2BHK in Whitefield
+
+Assistant Output:
+{'response_type': 'clarification', 'message': 'I still need the following details to estimate the price: area, rent, bathrooms'}
+
+You: 1200 sqft and rent 25000
+
+Assistant Output:
+{'response_type': 'clarification', 'message': 'I still need the following details to estimate the price: bathrooms'}
+
+You: 2 bathrooms
+
+Assistant Output:
+{'response_type': 'clarification', 'message': 'I need more information to proceed.'}
+
+You: exit
+(housepriceproject) user@Ablue:~/manipal/bengaluru_house_agent$ python app.py
+🏠 Bengaluru House Price Assistant
+Type 'exit' to quit.
+
+You: Estimate price for a 2BHK in Whitefield
+
+Assistant Output:
+{'response_type': 'clarification', 'message': 'I still need the following details to estimate the price: area, rent, bathrooms'}
+
+You: 1200 sqft and rent 25000
+
+Assistant Output:
+{'response_type': 'clarification', 'message': 'I still need the following details to estimate the price: bathrooms'}
+
+You: 2 bathrooms
+
+Assistant Output:
+{'response_type': 'final', 'data': {'price': {'status': 'success', 'input_features': {'area': 1200, 'rent': 25000, 'bathrooms': 2, 'BHK': 2, 'locality': 'Whitefield', 'facing': None, 'parking': None}, 'model_output': {'predicted_price_per_sqft': 3417.11}}}}
+
+You: exit
+(housepriceproject) user@Ablue:~/manipal/bengaluru_house_agent$ python app.py
+🏠 Bengaluru House Price Assistant
+Type 'exit' to quit.
+
+You: Estimate price for a 2BHK in Whitefield
+
+Assistant Output:
+{'response_type': 'clarification', 'message': 'I still need the following details to estimate the price: area, rent, bathrooms'}
+
+You: 1200 sqft and rent 25000
+
+Assistant Output:
+{'response_type': 'clarification', 'message': 'I still need the following details to estimate the price: bathrooms'}
+
+You: 2 bathrooms
+
+Assistant Output:
+{'response_type': 'final', 'message': 'Based on the details provided for a 2 BHK apartment in Whitefield, with an area of 1200 sqft, 2 bathrooms, and bike parking, the predicted price per square foot is approximately ₹3352.77. Given your current rent of ₹25,000, this aligns well with the market expectations for the area. If you have any further questions or need assistance, feel free to ask!'}
+
+You: what does the market look like for whitefeild
+
+Assistant Output:
+{'response_type': 'final', 'message': 'Based on your input for a 2 BHK apartment in Whitefield with an area of 1200 sqft, 2 bathrooms, and bike parking, the predicted price per square foot is approximately ₹3352.77. Given your specified rent of ₹25,000, this aligns well with the market expectations for the area. If you need further assistance or additional information, feel free to ask!'}
+
+
+##########################################################################################################################################################################################################################################################################
+
+
+
+(housepriceproject) abhilash25@ishpc:/data/abhilash25/abhilash25/bengaluru_house_agent$ python app.py
+Loading model on cuda...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights: 100%|██████████████████████████████████████████████████████████| 195/195 [00:01<00:00, 116.19it/s, Materializing param=model.norm.weight]
+🏠 Bengaluru House Price Assistant
+Type 'exit' to quit.
+
+You: give me price for 500sq ft 3 BHK 1 bathroom no parking
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+
+Assistant Output:
+{'response_type': 'clarification', 'message': 'I still need the following details to estimate the price: rent, locality'}
+
+You: In BTM Layout
+
+
+Assistant Output:
+{'response_type': 'clarification', 'message': 'I still need the following details to estimate the price: rent'}
+
+You: 
+Assistant Output:
+{'response_type': 'clarification', 'message': 'I still need the following details to estimate the price: rent'}
+
+You: with rent 50000
+
+
+Assistant Output:
+{'response_type': 'final', 'message': "Based on the details you've provided, the predicted price for a 3 BHK apartment in Whitefield with 500 sqft area, 1 bathroom, and facing East, without parking, is approximately Rs. 607,656. This estimate is derived from the current market data and pricing trends in the area."}
+
+You: 
+Assistant Output:
+{'response_type': 'final', 'message': "Based on the details you've provided, the predicted price for a 3 BHK apartment in Whitefield with 500 sqft area, 1 bathroom, and facing East, without parking, is approximately Rs. 607,656. This estimate is derived from the current market data and pricing trends in the area."}
+
+You: Tell me market trends in Whitefield
+
+Assistant Output:
+{'response_type': 'final', 'message': "Based on the details you've provided, the predicted price for a 3 BHK apartment in Whitefield with 500 sqft area, 1 bathroom, and facing East, without parking, is approximately Rs. 607,656. This estimate is derived from the current market data and pricing trends in the area."}
+
+You: exit
+
+
+
+##########################################################################################################################################################################################################################################################################
+
+
+(housepriceproject) abhilash25@ishpc:/data/abhilash25/abhilash25/bengaluru_house_agent$ python app.py
+Loading model on cuda...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights: 100%|██████████████████████████████████████████████████████████| 195/195 [00:01<00:00, 111.67it/s, Materializing param=model.norm.weight]
+🏠 Bengaluru House Price Assistant
+Type 'exit' to quit.
+
+You: give me price for 500sq ft 3 BHK 1 bathroom no parking
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+
+Assistant Output:
+{'response_type': 'clarification', 'message': 'I still need the following details to estimate the price: rent, locality'}
+
+You: In BTM Layout
+Traceback (most recent call last):
+  File "/data/abhilash25/abhilash25/bengaluru_house_agent/app.py", line 79, in <module>
+    output = orchestrate(user_input)
+  File "/data/abhilash25/abhilash25/bengaluru_house_agent/orchestrator/orchestrator.py", line 37, in orchestrate
+    results["market"] = market_info_agent(user_input)
+  File "/data/abhilash25/abhilash25/bengaluru_house_agent/agents/market_agent.py", line 38, in market_info_agent
+    parsed = json.loads(llm_output)
+  File "/usr/lib/python3.10/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/usr/lib/python3.10/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/usr/lib/python3.10/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+(housepriceproject) abhilash25@ishpc:/data/abhilash25/abhilash25/bengaluru_house_agent$ 
+
+
+
+
+##########################################################################################################################################################################################################################################################################
+
+
+(housepriceproject) abhilash25@ishpc:/data/abhilash25/abhilash25/bengaluru_house_agent$ python app.py 
+Loading model on cuda...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights: 100%|██████████████████████████████████████████████████████████| 195/195 [00:01<00:00, 117.41it/s, Materializing param=model.norm.weight]
+🏠 Bengaluru House Price Assistant
+Type 'exit' to quit.
+
+You: give me price for 500sq ft 3 BHK 1 bathroom no parking
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+
+Assistant Output:
+{'response_type': 'clarification', 'message': 'I still need the following details to estimate the price: rent, locality'}
+
+You: In BTM Layout
+
+Assistant Output:
+{'response_type': 'clarification', 'message': 'I still need the following details to estimate the price: rent'}
+
+You: with rent 50000
+
+Assistant Output:
+{'response_type': 'final', 'message': "Based on the details you've provided, the predicted price per square foot for a 3-BHK apartment in BTM Layout, with 500 sqft area, 1 bathroom, facing East, and no parking, is approximately Rs. 11,832.39."}
+
+You: Tell me market trends in Whitefield
+
+Assistant Output:
+{'response_type': 'final', 'message': 'Certainly! The real estate market in Whitefield is currently experiencing an upward trend, primarily driven by the demand from IT hubs and the excellent metro connectivity. The average price per square foot ranges between ₹7,500 and ₹9,000. Additionally, properties in this area offer a rental yield of 3–4%, making it a potentially profitable investment. The development of new residential projects is also contributing to the growing demand.'}
+
+You: Okay i want to know the general trends in the market as well as tell me the price prediction for the a 300sq ft 2 hhk in BTM  layout with rent 3000
+
+Assistant Output:
+{'response_type': 'final', 'message': "Based on the current market trends in BTM Layout, the average price per square foot ranges from ₹7,500 to ₹9,000. The area you're interested in is experiencing an upward trend, primarily driven by the demand from IT hubs, excellent metro connectivity, and new residential projects. The rental yield in this area is between 3–4%.\n\nRegarding the specific property you're considering, with an area of 300 sqft, 1 bathroom, 2 BHK, facing East, and no parking, the predicted price per square foot is approximately ₹3,461. This estimate takes into account the current market conditions and the features of the property."}
+
+You: exit
+
+
+
+##########################################################################################################################################################################################################################################################################
+
+
+
+(housepriceproject) abhilash25@ishpc:/data/abhilash25/abhilash25/bengaluru_house_agent$ python app.py
+Loading model on cuda...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights: 100%|██████████████████████████████████████████████████████████████████| 195/195 [00:02<00:00, 65.66it/s, Materializing param=model.norm.weight]
+🏠 Bengaluru House Price Assistant
+Type 'exit' to quit.
+
+You: give me price for 500sq ft 3 BHK 1 bathroom no parking
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+
+Assistant Output:
+{'response_type': 'clarification', 'message': 'I still need the following details to estimate the price: rent, locality'}
+
+You: In BTM Layout
+
+
+Assistant Output:
+{'response_type': 'clarification', 'message': 'I still need the following details to estimate the price: rent'}
+
+You: 
+Assistant Output:
+{'response_type': 'clarification', 'message': 'I still need the following details to estimate the price: rent'}
+
+You: with rent 50000
+
+Assistant Output:
+{'response_type': 'final', 'message': "Based on the details you've provided, the predicted price for a 3 BHK apartment in Whitefield with 500 sqft area, 1 bathroom, and facing East, without parking, is approximately Rs. 607,656. This estimate is derived from the current market data and pricing trends in the area."}
+
+You: ell me market trends in Whitefield^[[D^[[D^[[D^[[D^[[D^[[D^[[D^[[D^[[D^[               
+
+Assistant Output:
+{'response_type': 'final', 'message': 'Based on the information provided, the predicted price for a 3 BHK apartment with 1 bathroom, located in Whitefield, facing East, and without parking, is approximately ₹6,076,560. This estimate is based on an area of 500 sqft. The current market trends in Whitefield indicate an upward trend in property prices, primarily driven by the demand from IT hubs, metro connectivity, and new residential projects. The average price per sqft in the area ranges from ₹7,500 to ₹9,000, with a rental yield of 3–4%.'}
+
+You: Tell me market trends in Whitefield
+
+Assistant Output:
+{'response_type': 'final', 'message': 'Certainly! The real estate market in Whitefield is currently experiencing an upward trend, primarily driven by the demand from IT hubs and the excellent metro connectivity. The average price per square foot ranges between ₹7,500 and ₹9,000. Additionally, properties in this area offer a rental yield of 3–4%, making it a potentially profitable investment. The development of new residential projects is also contributing to the growing demand.'}
+
+You: Okay i want to know the general trends in the market as well as tell me the price prediction for the a 300sq ft 2 hhk in BTM  layout with rent 3000
+
+Assistant Output:
+{'response_type': 'final', 'message': "Based on the current market trends in BTM Layout, the average price per square foot ranges from ₹7,500 to ₹9,000. The area you're interested in is experiencing an upward trend, primarily driven by the demand from IT hubs, excellent metro connectivity, and new residential projects. The rental yield in this area is between 3–4%.\n\nRegarding the specific property you're considering, with an area of 300 sqft, 1 bathroom, 2 BHK, facing East, and no parking, the predicted price per square foot is approximately ₹3,461. This estimate takes into account the current market conditions and the features of the property."}
+
+You: okay what if i want the same property with parking for bike and car
+
+Assistant Output:
+{'response_type': 'final', 'message': "Based on the information provided, properties in BTM Layout with 2 BHK, 1 bathroom, and an area of 300 sqft are currently priced at approximately ₹30,000 per month. The average price per square foot in Whitefield is between ₹7,500 and ₹9,000, with a positive market trend driven by IT demand. Rental yields in the area are around 3–4%. If you're looking for a property with parking facilities for both bike and car, this locality seems to be a promising option."}
+
+You: exit
+
+
+
+##########################################################################################################################################################################################################################################################################

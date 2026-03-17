@@ -1,0 +1,17 @@
+source housepriceproject/bin/activate
+
+
+give me price for 500sq ft 3 BHK 1 bathroom no parking
+In BTM Layout
+with rent 50000
+
+
+Tell me market trends in Whitefield
+
+
+Okay i want to know the general trends in the market as well as tell me the price prediction for the a 300sq ft 2 hhk in BTM  layout with rent 3000
+
+
+Probelms:
+ - helluuciation due to lack of information and no implementation of Trawller/RAG system
+ - Better handeling of facing and parking data
